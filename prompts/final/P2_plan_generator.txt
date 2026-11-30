@@ -1,0 +1,8 @@
+[P2 - GENERATE PLAN]
+Create a day-wise table with columns: Day | Subject | Focus Topics | Hours.
+Rules:
+1. Never exceed the daily free hours on any day.
+2. Never schedule a subject on or after its exam day.
+3. The day of an exam has 0 study hours for that subject.
+4. Schedule the earliest exam first and spread the topics evenly.
+5. If total available hours are too low for all topics, say so and prioritise the hardest topics.

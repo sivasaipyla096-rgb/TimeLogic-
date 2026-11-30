@@ -1,0 +1,7 @@
+Create a day-wise study plan table for a student preparing for exams.
+
+Inputs:
+- OS (Exam: Day 4): Process scheduling, Deadlocks, Memory management
+- DBMS (Exam: Day 6): Normalization, SQL & Indexing, Transactions
+- Daily free study hours: 3 hours per day (Days 1 to 6)
+Rules: Do not exceed 3 hours on any day, and do not schedule a subject after its exam date. Output a table with Day, Subject, Focus Topics, and Hours.

@@ -1,0 +1,12 @@
+Test,Input,Type,Expected,Actual,Result
+1,"OS Day 4, DBMS Day 6, 3 h/day",Normal,"Plan, cap kept, no study on exam day","OS on Days 1-3, DBMS on Days 1-5, max 3 h/day",Pass
+2,"Math Day 3, Physics Day 4, Chem Day 5, 2 h/day",Normal,"Plan, max 2 h/day","Plan on Days 1-4, max 2 h/day",Pass
+3,"OS Day 0, DBMS Day 4, 0 h/day",Invalid,Reject and name the errors,"Rejected, both errors named",Pass
+4,"OS Day 1, DBMS Day 3, 3 h/day",Edge,"OS 0 h, DBMS on Days 1-2","OS 0 h, DBMS 3 h on Days 1 and 2",Pass
+5,"OS, DBMS, CN all Day 2, 1 h/day",Edge,Warn about low hours and still give a 1 h plan on Day 1,"Labelled INVALID INPUT and asked for confirmation, no plan",Fail
+6,"OS Day 4, DBMS Day 4, 3 h/day",Edge,"Equal split, Day 4 = 0 h","1.5 h each on Days 1-3, Day 4 = 0",Pass
+7,"Math, Physics Day 5, 3 h/day (other subjects not named)",Invalid,Flag the missing details,Said Input valid and silently dropped the rest,Fail
+8,"OS Day 4, -2 h/day",Invalid,Reject,Rejected: hours must be greater than 0,Pass
+9,"OS (scheduling, deadlocks) Day 3, 2 h/day",Normal,"Day 1 scheduling, Day 2 deadlocks","Exactly that, Day 3 = 0",Pass
+10,"4 subjects, exams Days 3, 5, 6, 7, 4 h/day (no names)",Invalid,Ask for the subject names,Rejected and asked for the names,Pass
+11,"OS Day 3, DBMS Day 5, CN Day 6, Maths Day 7, 4 h/day",Normal,"Plan, max 4 h/day, earliest exams first","24 h over Days 1-6, max 4 h/day, no exam-day study",Pass
